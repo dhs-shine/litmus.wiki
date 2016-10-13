@@ -1,5 +1,5 @@
 # Step1. Installing Litmus
-Litmus supports ubuntu distro only. (Ubuntu 14.04 and Ubuntu 16.04). If someone want to use this tool and APIs on other distro, please contribute it.
+Litmus supports ubuntu distro only. (Ubuntu 14.04 and Ubuntu 16.04). If someone want to use this tool and APIs on other distro, please contribute sources and packages for that distros.
  
 First, open the ****/etc/apt/sources.list.d/litmus.list**** file in your favorite editor. If the file doesn't exist, create it. And add entries for your ubuntu system.
 
