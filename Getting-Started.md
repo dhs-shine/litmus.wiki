@@ -5,11 +5,11 @@ First, open the ****/etc/apt/sources.list.d/litmus.list**** file in your favorit
 
 For Ubuntu 14.04
 
-    deb http://download.tizen.org/tools/latest-release/Ubuntu_14.04/ /
+    deb http://download.tizen.org/live/Tools/Ubuntu_14.04/ /
 
 For Ubuntu 16.04
 
-    deb http://download.tizen.org/tools/latest-release/Ubuntu_16.04/ /
+    deb http://download.tizen.org/live/Tools/Ubuntu_16.04/ /
 
 Update apt cache.
 
