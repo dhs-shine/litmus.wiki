@@ -28,7 +28,7 @@ And install a package litmus.
 
     sudo apt-get install litmus
 
-### Step. Create a Litmus test project
+### Step2. Create a Litmus test project
 Litmus test manager helps you to manage your test project with command line interface. 
 First, list all of Litmus project on your environment.
 
