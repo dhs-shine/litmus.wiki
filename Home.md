@@ -66,6 +66,7 @@ You can see that the following project components exist under the project path.
 These are config files and python scripts for your testing. If you run this test project with litmus test launcher then **userscript.py** is the entry point of this. Please open it.
 
 userscript.py:
+
     #!/usr/bin/env python3
     import os
     from litmus.core.util import load_yaml
@@ -132,6 +133,7 @@ This is a simple python script and main() is the entry point. You can find class
 This default template just download a latest 3.0 mobile profile binary for TM1 and acquire an available device from your environment, and flash the binary to acquired device. And just run testcases from tc_mobile.yaml.
 
 conf_mobile.yaml:
+
     binary_urls:
         - http://download.tizen.org/snapshots/tizen/mobile/latest/images/target-TM1/mobile-wayland-armv7l-tm1/
     username: <username>
@@ -139,6 +141,7 @@ conf_mobile.yaml:
 
 
 tc_mobile.yaml:     
+
     testcases:
       - name: verify_process_is_running
         from: litmus.helper.tests
