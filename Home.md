@@ -7,7 +7,7 @@ This tool provides python APIs for controlling devices. (Flash binaries to devic
 
 # Getting Started
 
-###  Step1. Installing Litmus
+###  Step1. Install Litmus
 Litmus supports ubuntu distro only. (Ubuntu 14.04 and Ubuntu 16.04). If someone wants to use this tool and APIs on other linux distro, please contribute sources and packages, dependencies for that distro.
  
 First, open the **/etc/apt/sources.list.d/litmus.list** file in your favorite editor. If the file doesn't exist, create it. And add entries for your ubuntu system.
@@ -192,3 +192,14 @@ tc_mobile.yaml:
         wifi_apname: setup
         wifi_password:
         result_dir: result
+
+### Step3. Run the Litmus test project
+You can run this test project as follow:
+
+    litmus run 3.0-mobile-tm1
+
+This will create an temporary dir as working dir and copy all files under project path to working dir. main() function will be executed and temporary working dir will be deleted after testing.
+If you want to keep test results in working directory then please use -d option to set working directory.
+
+    litmus run 3.0-mobile-tm1 -d ~/test_result
+
