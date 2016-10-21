@@ -7,6 +7,18 @@ This tool provides python APIs for controlling devices. (Flash binaries to devic
 
 # Getting Started
 
+### Prerequisite
+Litmus uses sdb to communicate with device. sdb is not released on download.tizen.org/tools but you can find it from sdk.
+Install sdb from tizen sdk or download binary from below url.
+
+32bit: 
+    http://download.tizen.org/sdk/tizenstudio/official/binary/sdb_2.2.89_ubuntu-32.zip
+
+64bit: 
+    http://download.tizen.org/sdk/tizenstudio/official/binary/sdb_2.2.89_ubuntu-64.zip
+
+Unzip this package and copy sdb binary to /usr/bin
+
 ###  Step1. Install Litmus
 Litmus supports ubuntu distro only. (Ubuntu 14.04 and Ubuntu 16.04). If someone wants to use this tool and APIs on other linux distro, please contribute sources and packages, dependencies for that distro.
  
@@ -27,6 +39,24 @@ Update apt cache.
 And install a package litmus.
 
     sudo apt-get install litmus
+
+
+
+You can also clone source code from github and create a debian package to use latest version.
+
+First, clone latest source code from github.
+
+    git clone https://github.com/dhs-shine/litmus
+
+Build a deb package with debuild
+
+    cd litmus
+    debuild
+
+Install the deb package by using dpkg
+
+    cd ..
+    sudo dpkg -i litmus_0.3.4-1_amd64.deb
 
 ### Step2. Create a Litmus test project
 Litmus project manager helps you to manage your test project with command line interface. 
