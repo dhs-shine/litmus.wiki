@@ -216,4 +216,4 @@ If you want to keep test results in working directory then please use -d option.
 
     litmus run 3.0-mobile-tm1 -d ~/test_result
 
-Then ~/test_result will be the working dir and litmus test launcher does not delete this after testing.
+~/test_result will be the working dir and litmus test launcher does not delete this after testing.
