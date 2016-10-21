@@ -194,12 +194,26 @@ tc_mobile.yaml:
         result_dir: result
 
 ### Step3. Run the Litmus test project
-You can run this test project as follow:
+Before running this test project, you have to configure topology file. Default path of topology file is ~/.litmus/topology. Please open it.
+
+    [TM1_001]
+    dev_type = standalone_tm1
+    serialno = 0000d86100006200
+
+You have to write this ini file as above to create a topology of your test environment. If you don't know serial number of your device then please use 'sdb devices' command.
+
+    [dhsshin@dhsshin-Samsung-DeskTop-System]$ sdb devices
+    List of devices attached
+    0000d86100006200        device          TM1
+
+After configuring topology, you can run your test project as follow:
 
     litmus run 3.0-mobile-tm1
 
-This will create an temporary dir as working dir and copy all files under project path to working dir. main() function will be executed and temporary working dir will be deleted after testing.
-If you want to keep test results in working directory then please use -d option to set working directory.
+This will create a temporary directory as working dir and copy all files under project path to working dir. 
+main() function will be executed and temporary working dir will be deleted after testing.
+If you want to keep test results in working directory then please use -d option.
 
     litmus run 3.0-mobile-tm1 -d ~/test_result
 
+Then ~/test_result will be the working dir and litmus test launcher does not delete this after testing.
