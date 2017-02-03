@@ -60,7 +60,7 @@ Build a deb package with debuild
 Install the deb package by using dpkg
 
     cd ..
-    sudo dpkg -i litmus_0.3.4-1_amd64.deb
+    sudo dpkg -i litmus_0.3.5-1_amd64.deb
 
 ### Step2. Create a Litmus test project
 Litmus project manager helps you to manage your test project with command line interface. 
