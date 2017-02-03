@@ -1,5 +1,3 @@
-Welcome to the litmus wiki!
-
 Litmus is an automated testing tool for tizen platform on arm devices.
 
 This tool provides python APIs for controlling devices. (Flash binaries to device/ Power up and down device/ Run commands on device/ Push and pull files/ Take screenshots) And this also provides test project manager and test project launcher.
